@@ -186,6 +186,20 @@
           }
         },
         {
+          "src": "assets/2026-12-work-1.jpg",
+          "caption": {
+            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+          }
+        },
+        {
+          "src": "assets/2026-12-work-2.jpg",
+          "caption": {
+            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+          }
+        },
+        {
           "type": "break",
           "label": {
             "ko": "바다를 찾아가는 사람들; 2026; 제작과정 및 연구이미지; 포항,구룡포해수욕장",
