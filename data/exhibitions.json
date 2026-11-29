@@ -1,5 +1,29 @@
 {
   "exhibitions": [
+     {
+  "id": "2023-11-group",
+  "date": "2023-11-07",
+  "venue": { "ko": "장소 이름", "en": "Venue name" },
+  "city": { "ko": "서울, 한국", "en": "Seoul, Korea" },
+  "kind": { "ko": "개인전", "en": "solo exhibition" },
+  "title": { "ko": "전시 제목", "en": "Exhibition title" },
+  "images": [  
+        {
+          "src": "assets/2023-11-install-1.jpg",
+          "caption": {
+            "ko": "전경; 2026; 장소, 서울; 사진: ",
+            "en": "installation view; 2026; Venue, Seoul; photo: Name"
+          }
+        },
+    {
+          "src": "assets/2023-11-work-1.jpg",
+          "caption": {
+            "ko": "전경; 2026; 장소, 서울; 사진: ",
+            "en": "installation view; 2026; Venue, Seoul; photo: Name"
+          }
+        }        
+  ]
+},
     {
   "id": "2024-12-group",
   "date": "2024-12-03",
