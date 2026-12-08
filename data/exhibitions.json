@@ -3,23 +3,23 @@
      {
   "id": "2023-11-group",
   "date": "2023-11-07",
-  "venue": { "ko": "장소 이름", "en": "Venue name" },
+  "venue": { "ko": "K-art 갤러리", "en": "K-art gallery" },
   "city": { "ko": "서울, 한국", "en": "Seoul, Korea" },
-  "kind": { "ko": "개인전", "en": "solo exhibition" },
-  "title": { "ko": "전시 제목", "en": "Exhibition title" },
+  "kind": { "ko": "단체전", "en": "group exhibition" },
+  "title": { "ko": "하나는 움직이는 것에,하나는 생각하는 것에", "en": "one for moving, one for thinking" },
   "images": [  
         {
           "src": "assets/2023-11-install-1.jpg",
           "caption": {
-            "ko": "전경; 2026; 장소, 서울; 사진: ",
-            "en": "installation view; 2026; Venue, Seoul; photo: Name"
+            "ko": "전경; 2023; K-art 갤러리, 서울; 작가제공 ",
+            "en": "installation view; 2023; K-art gallery, Seoul; courtesy of the artist"
           }
         },
     {
           "src": "assets/2023-11-work-1.jpg",
           "caption": {
-            "ko": "전경; 2026; 장소, 서울; 사진: ",
-            "en": "installation view; 2026; Venue, Seoul; photo: Name"
+            "ko": "이현아; 열려있는 저장고; 2023; 철제서랍,스티로폼,천,60여개의 석고틀 조각,스티커,리본,나무판넬; 크기; 작가 제공",
+            "en": "Hyunai; Title; 2023; Metal drawers, styrofoam, fabric, about 60 pieces of plaster molds, sticker, ribbon, wooden panel; dimensions; courtesy of the artist"
           }
         }        
   ]
