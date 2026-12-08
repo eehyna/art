@@ -264,7 +264,7 @@
         },
         
         { 
-          "type": "break"
+          "type": "break",
           "label": {
             "ko": "글과 비평",
             "en": "..."
@@ -273,7 +273,7 @@
         { "src": "assets/2026-12-text-critic-1.jpg", "caption": { "ko": "평론; 최소현; 1/4", "en": "critical essay; 1/4" } },
         { "src": "assets/2026-12-text-critic-2.jpg", "caption": { "ko": "평론; 최소현; 2/4", "en": "critical essay; 2/4" } },
         { "src": "assets/2026-12-text-critic-3.jpg", "caption": { "ko": "평론; 최소현; 3/4", "en": "critical essay; 3/4" } },
-        { "src": "assets/2026-12-text-critic-4.jpg", "caption": { "ko": "평폰; 최소현; 4/4", "en": "critical essay; 4/4" } },
+        { "src": "assets/2026-12-text-critic-4.jpg", "caption": { "ko": "평론; 최소현; 4/4", "en": "critical essay; 4/4" } },
         {
           "type": "text",
           "title": {
