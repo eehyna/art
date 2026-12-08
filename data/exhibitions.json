@@ -152,32 +152,25 @@
   ]
 },
     {
-      "id": "sample-2026-12",
-      "date": "2026-12-27",
+      "id": "2026-12-group",
+      "date": "2026-12-23",
       "venue": {
-        "ko": "장소 이름",
-        "en": "Venue name"
+        "ko": "동빈문화창고1969",
+        "en": "iceculturecargo1969"
       },
       "city": {
-        "ko": "서울, 한국",
-        "en": "Seoul, Korea"
+        "ko": "포항, 한국",
+        "en": "Pohang, Korea"
       },
       "kind": {
-        "ko": "개인전",
-        "en": "solo exhibition"
+        "ko": "단체전",
+        "en": "group exhibition"
       },
       "title": {
-        "ko": "전시 제목",
-        "en": "Exhibition title"
+        "ko": "2026 아라예술촌 입주작가 성과보고전 사라진 것들의 다음",
+        "en": "2026 Ara Art Space Artist Residence Final Exhibition"
       },
       "images": [
-        {
-          "type": "break",
-          "label": {
-            "ko": "전경",
-            "en": "Installation views"
-          }
-        },
         {
           "src": "assets/placeholder.svg",
           "caption": {
@@ -188,8 +181,8 @@
         {
           "src": "assets/2026-12-work-16.jpg",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 펼쳐지는 토르소; 2026; 석고,모래,실리콘,붙어나온 고무끈과 부스러기들; 14x88x68cm; 사진:정건우",
+            "en": "Hyunai; Unfolding torso; 2026; plaster, sand, silicone, attached rubber bands and debris; 14x88x68cm; photo:Kunwoo Jung"
           }
         },
          { 
@@ -272,6 +265,10 @@
         
         { 
           "type": "break"
+          "label": {
+            "ko": "글과 비평",
+            "en": "..."
+          }
         },
         { "src": "assets/2026-12-text-critic-1.jpg", "caption": { "ko": "평론; 최소현; 1/4", "en": "critical essay; 1/4" } },
         { "src": "assets/2026-12-text-critic-2.jpg", "caption": { "ko": "평론; 최소현; 2/4", "en": "critical essay; 2/4" } },
