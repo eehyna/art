@@ -210,6 +210,13 @@
           }
         },
         {
+          "src": "assets/2026-12-work-17.jpg",
+          "caption": {
+            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+          }
+        },
+        {
           "src": "assets/2026-12-work-02.jpg",
           "caption": {
             "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
@@ -270,10 +277,10 @@
             "en": "..."
           }
         },
-        { "src": "assets/2026-12-text-critic-1.jpg", "caption": { "ko": "평론; 최소현; 1/4", "en": "critical essay; 1/4" } },
-        { "src": "assets/2026-12-text-critic-2.jpg", "caption": { "ko": "평론; 최소현; 2/4", "en": "critical essay; 2/4" } },
-        { "src": "assets/2026-12-text-critic-3.jpg", "caption": { "ko": "평론; 최소현; 3/4", "en": "critical essay; 3/4" } },
-        { "src": "assets/2026-12-text-critic-4.jpg", "caption": { "ko": "평론; 최소현; 4/4", "en": "critical essay; 4/4" } },
+        { "src": "assets/2026-12-text-critic-1.jpg", "caption": { "ko": "최소현; 물결이 빚어낸 풍경에서 1/4", "en": "critical essay; 1/4" } },
+        { "src": "assets/2026-12-text-critic-2.jpg", "caption": { "ko": "최소현; 물결이 빚어낸 풍경에서 2/4", "en": "critical essay; 2/4" } },
+        { "src": "assets/2026-12-text-critic-3.jpg", "caption": { "ko": "최소현; 물결이 빚어낸 풍경에서 3/4", "en": "critical essay; 3/4" } },
+        { "src": "assets/2026-12-text-critic-4.jpg", "caption": { "ko": "최소현; 물결이 빚어낸 풍경에서 4/4", "en": "critical essay; 4/4" } },
         {
           "type": "text",
           "title": {
