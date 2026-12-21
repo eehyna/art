@@ -178,6 +178,9 @@
             "en": "installation view; 2026; Venue, Pohang; photo: Name"
           }
         },
+        { 
+          "type": "break"
+        },
         {
           "src": "assets/2026-12-install-04.JPG",
           "caption": {
@@ -185,45 +188,7 @@
             "en": "installation view; 2026; Venue, Pohang; photo: Name"
           }
         },
-        {
-          "src": "assets/2026-12-install-05.JPG",
-          "caption": {
-            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
-            "en": "installation view; 2026; Venue, Pohang; photo: Name"
-          }
-        },
-        {
-          "src": "assets/2026-12-install-02.JPG",
-          "caption": {
-            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
-            "en": "installation view; 2026; Venue, Pohang; photo: Name"
-          }
-        },
-         {
-          "src": "assets/2026-12-install-06.JPG",
-          "caption": {
-            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
-            "en": "installation view; 2026; Venue, Pohang; photo: Name"
-          }
-        },
-         {
-          "src": "assets/2026-12-install-01.JPG",
-          "caption": {
-            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
-            "en": "installation view; 2026; Venue, Pohang; photo: Name"
-          }
-        },
-        {
-          "src": "assets/2026-12-work-16.jpg",
-          "caption": {
-            "ko": "이현아; 펼쳐지는 토르소; 2026; 석고,모래,실리콘,붙어나온 고무끈과 부스러기들; 14x88x68cm; 사진:정건우",
-            "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone, attached rubber bands and debris; 14x88x68cm; photo:Kunwoo Jung"
-          }
-        },
-         { 
-          "type": "break"
-        },
-        {
+             {
           "src": "assets/2026-12-work-01.jpg",
           "caption": {
             "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
@@ -258,6 +223,48 @@
             "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
+         { 
+          "type": "break"
+        },
+        {
+          "src": "assets/2026-12-install-05.JPG",
+          "caption": {
+            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
+            "en": "installation view; 2026; Venue, Pohang; photo: Name"
+          }
+        },
+        {
+          "src": "assets/2026-12-install-02.JPG",
+          "caption": {
+            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
+            "en": "installation view; 2026; Venue, Pohang; photo: Name"
+          }
+        },
+        { 
+          "type": "break"
+        },
+        {
+          "src": "assets/2026-12-install-06.JPG",
+          "caption": {
+            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
+            "en": "installation view; 2026; Venue, Pohang; photo: Name"
+          }
+        },
+         {
+          "src": "assets/2026-12-install-01.JPG",
+          "caption": {
+            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
+            "en": "installation view; 2026; Venue, Pohang; photo: Name"
+          }
+        },
+        {
+          "src": "assets/2026-12-work-16.jpg",
+          "caption": {
+            "ko": "이현아; 펼쳐지는 토르소; 2026; 석고,모래,실리콘,붙어나온 고무끈과 부스러기들; 14x88x68cm; 사진:정건우",
+            "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone, attached rubber bands and debris; 14x88x68cm; photo:Kunwoo Jung"
+          }
+        },
+        
         {
           "type": "break",
           "label": {
