@@ -91,7 +91,7 @@
   "venue": { "ko": "아라예술촌", "en": "Venue name" },
   "city": { "ko": "포항, 한국", "en": "Pohang, Korea" },
   "kind": { "ko": "단체전", "en": "group exhibition" },
-  "title": { "ko": 2026 아라예술촌 입주작가 프리뷰전 "소통의 가능성", "en": "Exhibition title" },
+  "title": { "ko": "2026 아라예술촌 입주작가 프리뷰전 소통의 가능성", "en": "Exhibition title" },
   "images": [  
         {
           "src": "assets/2026-3-install-1.jpg",
@@ -167,8 +167,8 @@
         "en": "group exhibition"
       },
       "title": {
-        "ko": 2026 아라예술촌 입주작가 성과보고전 "사라진 것들의 다음",
-        "en": 2026 Ara Art Space Artist Residence Final Exhibition "사라진 것들의 다음"
+        "ko": "2026 아라예술촌 입주작가 성과보고전 사라진 것들의 다음",
+        "en": "2026 Ara Art Space Artist Residence Final Exhibition "
       },
       "images": [
         {
