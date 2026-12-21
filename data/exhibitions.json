@@ -27,10 +27,10 @@
     {
   "id": "2024-12-group",
   "date": "2024-12-03",
-  "venue": { "ko": "장소 이름", "en": "Venue name" },
+  "venue": { "ko": "K-art 갤러리", "en": "K-art gallery" },
   "city": { "ko": "서울, 한국", "en": "Seoul, Korea" },
-  "kind": { "ko": "개인전", "en": "solo exhibition" },
-  "title": { "ko": "전시 제목", "en": "Exhibition title" },
+  "kind": { "ko": "단체전", "en": "group exhibition" },
+  "title": { "ko": "오해를 복제하기 주의를 기울여서 계속", "en": "Exhibition title" },
   "images": [  
         {
           "src": "assets/2024-12-install-1.jpg",
@@ -42,29 +42,29 @@
         {
           "src": "assets/2024-12-work-1.jpg",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
          {
           "src": "assets/2024-12-work-5.jpg",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
          {
           "src": "assets/2024-12-work-2.jpg",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
         {
           "src": "assets/2024-12-work-3.jpg",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
     
@@ -88,9 +88,9 @@
 {
   "id": "2026-3-group",
   "date": "2026-03-06",
-  "venue": { "ko": "장소 이름", "en": "Venue name" },
-  "city": { "ko": "서울, 한국", "en": "Seoul, Korea" },
-  "kind": { "ko": "개인전", "en": "solo exhibition" },
+  "venue": { "ko": "아라예술촌", "en": "Venue name" },
+  "city": { "ko": "포항, 한국", "en": "Pohang, Korea" },
+  "kind": { "ko": "단체전", "en": "group exhibition" },
   "title": { "ko": "2026 아라예술촌 입주작가 프리뷰전 소통의 가능성", "en": "Exhibition title" },
   "images": [  
         {
@@ -103,50 +103,50 @@
         {
           "src": "assets/2026-3-work-1.JPG",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
          {
           "src": "assets/2026-3-work-2.JPG",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
          {
           "src": "assets/2026-3-work-3.jpg",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
         {
           "src": "assets/2026-3-work-4.JPG",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
     {
           "src": "assets/2026-3-work-5.JPG",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
     {
           "src": "assets/2026-3-work-6.JPG",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
       {
         "src": "assets/2026-3-install-2.jpg",
           "caption": {
-            "ko": "전경; 2026; 장소, 서울; 작가제공",
-            "en": "installation view; 2026; Venue, Seoul; photo: Name"
+            "ko": "전경; 2026; 장소, 포항; 작가제공",
+            "en": "installation view; 2026; Venue, Pohang; photo: Name"
           }
         }
   ]
@@ -174,15 +174,15 @@
         {
           "src": "assets/placeholder.svg",
           "caption": {
-            "ko": "전경; 2026; 장소, 서울; 사진: 이름",
-            "en": "installation view; 2026; Venue, Seoul; photo: Name"
+            "ko": "전경; 2026; 장소, 포항; 사진: 이름",
+            "en": "installation view; 2026; Venue, Pohang; photo: Name"
           }
         },
         {
           "src": "assets/2026-12-work-16.jpg",
           "caption": {
             "ko": "이현아; 펼쳐지는 토르소; 2026; 석고,모래,실리콘,붙어나온 고무끈과 부스러기들; 14x88x68cm; 사진:정건우",
-            "en": "Hyunai; Unfolding torso; 2026; plaster, sand, silicone, attached rubber bands and debris; 14x88x68cm; photo:Kunwoo Jung"
+            "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone, attached rubber bands and debris; 14x88x68cm; photo:Kunwoo Jung"
           }
         },
          { 
@@ -191,42 +191,42 @@
         {
           "src": "assets/2026-12-work-01.jpg",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
         {
           "src": "assets/2026-12-work-01-1.jpg",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
         {
           "src": "assets/2026-12-work-01-2.jpg",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
         {
           "src": "assets/2026-12-work-17.jpg",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
         {
           "src": "assets/2026-12-work-02.jpg",
           "caption": {
-            "ko": "현아이; 작품명; 2026; 재료; 크기; 작가 제공",
-            "en": "Hyunai; Title; 2026; materials; dimensions; courtesy of the artist"
+            "ko": "이현아; 작품명; 2026; 재료; 크기; 작가 제공",
+            "en": "Hyuna Lee; Title; 2026; materials; dimensions; courtesy of the artist"
           }
         },
         {
           "type": "break",
           "label": {
-            "ko": "바다를 찾아가는 사람들; 2026; 제작과정 및 연구이미지; 포항,구룡포해수욕장",
+            "ko": "바다를 찾아가는 사람들의 발자국; 2026; 연구이미지; 포항,구룡포해수욕장",
             "en": "..."
           }
         },
