@@ -172,9 +172,44 @@
       },
       "images": [
         {
-          "src": "assets/placeholder.svg",
+          "src": "assets/2026-12-install-03.JPG",
           "caption": {
-            "ko": "전경; 2026; 장소, 포항; 사진: 이름",
+            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
+            "en": "installation view; 2026; Venue, Pohang; photo: Name"
+          }
+        },
+        {
+          "src": "assets/2026-12-install-04.JPG",
+          "caption": {
+            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
+            "en": "installation view; 2026; Venue, Pohang; photo: Name"
+          }
+        },
+        {
+          "src": "assets/2026-12-install-05.JPG",
+          "caption": {
+            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
+            "en": "installation view; 2026; Venue, Pohang; photo: Name"
+          }
+        },
+        {
+          "src": "assets/2026-12-install-02.JPG",
+          "caption": {
+            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
+            "en": "installation view; 2026; Venue, Pohang; photo: Name"
+          }
+        },
+         {
+          "src": "assets/2026-12-install-06.JPG",
+          "caption": {
+            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
+            "en": "installation view; 2026; Venue, Pohang; photo: Name"
+          }
+        },
+         {
+          "src": "assets/2026-12-install-01.JPG",
+          "caption": {
+            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
             "en": "installation view; 2026; Venue, Pohang; photo: Name"
           }
         },
