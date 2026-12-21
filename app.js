@@ -42,7 +42,7 @@
   function headline(x, l) {
     var parts = [t(x.venue, l), t(x.city, l), t(x.kind, l)].filter(Boolean).join(', ');
     var title = t(x.title, l);
-    if (title) parts += (parts ? ', ' : '') + (l === 'ko' ? '《' + title + '》' : '“' + title + '”');
+    if (title) parts += (parts ? ', ' : '') + '“' + title + '”';
     return dateLabel(x.date, l) + '    ' + parts;
   }
 
