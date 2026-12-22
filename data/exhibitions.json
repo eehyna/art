@@ -217,24 +217,7 @@
           "type": "break"
         },
         {
-          "src": "assets/2026-12-install-04.JPG",
-          "caption": {
-            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
-            "en": "installation view; 2026; Venue, Pohang; photo: Name"
-          }
-        },
-         { 
-          "type": "break"
-        },
-        {
           "src": "assets/2026-12-install-05.JPG",
-          "caption": {
-            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
-            "en": "installation view; 2026; Venue, Pohang; photo: Name"
-          }
-        },
-        {
-          "src": "assets/2026-12-install-02.JPG",
           "caption": {
             "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
             "en": "installation view; 2026; Venue, Pohang; photo: Name"
@@ -271,6 +254,9 @@
             "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone, attached rubber bands and debris; 14x88x68cm; photo:Kunwoo Jung"
           }
         },
+        { 
+          "type": "break"
+        },
         {
           "src": "assets/2026-12-work-17-01.jpg",
           "caption": {
@@ -306,33 +292,8 @@
             "en": "Hyuna Lee; Unfolding torso; 2026; plaster, silicone, timber; 11x100x72cm; courtesy of the artist"
           }
         },
-        {
-          "src": "assets/placeholder.svg",
-          "caption": {
-            "ko": "이현아; 펼쳐지는 토르소; 2026; 석고, 실리콘, 각목; 11x100x72cm; 사진:",
-            "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone, attached rubber bands and debris; 14x88x68cm; photo:Kunwoo Jung"
-          }
-        },
-        {
-          "src": "assets/placeholder.svg",
-          "caption": {
-            "ko": "이현아; 펼쳐지는 토르소; 2026; 석고, 실리콘, 각목; 11x100x72cm; 사진:",
-            "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone, attached rubber bands and debris; 14x88x68cm; photo:Kunwoo Jung"
-          }
-        },
-        {
-          "src": "assets/placeholder.svg",
-          "caption": {
-            "ko": "이현아; 펼쳐지는 토르소; 2026; 석고, 실리콘, 각목; 11x100x72cm; 사진:",
-            "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone, attached rubber bands and debris; 14x88x68cm; photo:Kunwoo Jung"
-          }
-        },
-        {
-          "src": "assets/placeholder.svg",
-          "caption": {
-            "ko": "이현아; 펼쳐지는 토르소; 2026; 석고, 실리콘, 각목; 11x100x72cm; 사진:",
-            "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone, attached rubber bands and debris; 14x88x68cm; photo:Kunwoo Jung"
-          }
+        { 
+          "type": "break"
         },
         {
           "src": "assets/2026-12-install-06.JPG",
@@ -348,8 +309,6 @@
             "en": "installation view; 2026; Venue, Pohang; photo: Name"
           }
         },
-       
-        
         {
           "type": "break",
           "label": {
