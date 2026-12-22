@@ -219,8 +219,15 @@
         {
           "src": "assets/2026-12-install-05.JPG",
           "caption": {
-            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 박민우",
+            "ko": "전경; 사라진 것들의 다음; 2026; 동빈문화창고1969, 포항; 사진: 아트만",
             "en": "installation view; 2026; Venue, Pohang; photo: Name"
+          }
+        },
+        {
+          "src": "assets/2026-12-work-24-01.jpg",
+          "caption": {
+            "ko": "이현아; 바다를 찾아가는 사람들의 발자국, 2026, 판넬, 실리콘, 모래, 116x91cm; 작가제공",
+            "en": "Hyuna Lee; Footprints of People Heading Toward the Sea; 2026; panel, silicone, sand, 116x91cm; courtesy of the artist"
           }
         },
         { 
@@ -321,6 +328,37 @@
           "caption": {
             "ko": "이현아; 펼쳐지는 토르소; 2026; 석고, 모래, 실리콘, 각목; 14x100x70cm; 작가제공",
             "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone, timber; 14x100x70cm; courtesy of the artist"
+          }
+        },
+        { 
+          "type": "break"
+        },
+        {
+          "src": "assets/2026-12-work-19-01.jpg",
+          "caption": {
+            "ko": "이현아; 펼쳐지는 토르소; 2026; 석고, 모래, 실리콘; 63x58x63cm; 작가제공",
+            "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone; 63x58x63cm; courtesy of the artist"
+          }
+        },
+         {
+          "src": "assets/2026-12-work-19-02.jpg",
+          "caption": {
+            "ko": "이현아; 펼쳐지는 토르소; 2026; 석고, 모래, 실리콘; 63x58x63cm; 작가제공",
+            "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone; 63x58x63cm; courtesy of the artist"
+          }
+        },
+         {
+          "src": "assets/2026-12-work-19-03.jpg",
+          "caption": {
+            "ko": "이현아; 펼쳐지는 토르소; 2026; 석고, 모래, 실리콘; 63x58x63cm; 작가제공",
+            "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone; 63x58x63cm; courtesy of the artist"
+          }
+        },
+         {
+          "src": "assets/2026-12-work-19-04.jpg",
+          "caption": {
+            "ko": "이현아; 펼쳐지는 토르소; 2026; 석고, 모래, 실리콘; 63x58x63cm; 작가제공",
+            "en": "Hyuna Lee; Unfolding torso; 2026; plaster, sand, silicone; 63x58x63cm; courtesy of the artist"
           }
         },
         { 
