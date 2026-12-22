@@ -71,7 +71,7 @@ body.locked { overflow:hidden; }
 .info p { margin:0 0 8px; }
 
 @media (max-width:600px) {
-  :root { --pad:16px; --mpad:8px; }   /* --pad: 헤더 좌우 여백, --mpad: 메인(전시 내용) 좌우 여백 */
+  :root { --pad:16px; --mpad:2px; }   /* --pad: 헤더 좌우 여백, --mpad: 메인(전시 내용) 좌우 여백 */
 
   main { padding-left:var(--mpad); padding-right:var(--mpad); }
 
